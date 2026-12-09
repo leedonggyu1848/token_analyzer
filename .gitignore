@@ -22,3 +22,25 @@ rustc-ice-*.txt
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+
+# 수집 결과 DB (로그에서 언제든 다시 만들 수 있다)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# 브라우저 자동화 산출물
+.playwright-mcp/

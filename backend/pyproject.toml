@@ -1,0 +1,29 @@
+[project]
+name = "token-analyzer"
+version = "0.1.0"
+description = "Claude Code 세션 로그 토큰/시간 분석기"
+authors = [
+    { name = "leedonggyu1848", email = "leedong1848@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "fastapi>=0.165.0",
+    "orjson>=3.13.0",
+    "pyarrow>=26.0.1",
+    "uvicorn[standard]>=0.55.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx2>=2.16.2",
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+token-analyzer-ingest = "token_analyzer.ingest.run:main"
+token-analyzer = "token_analyzer.api.main:run"
